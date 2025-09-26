@@ -5,6 +5,7 @@ import {
   CardHeader,
   CardTitle,
 } from '@/components/ui/card';
+import { FdCalculator } from './components/fd-calculator';
 
 export default function Home() {
   return (
@@ -18,7 +19,7 @@ export default function Home() {
           </CardDescription>
         </CardHeader>
         <CardContent>
-          <p>Calculator form will go here.</p>
+          <FdCalculator />
         </CardContent>
       </Card>
     </div>
